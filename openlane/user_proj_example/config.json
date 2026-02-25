@@ -1,0 +1,118 @@
+{
+    "DESIGN_NAME": "rfx_fabric_top",
+    "DESIGN_IS_CORE": 0,
+    "VERILOG_FILES": [
+        "dir::../../verilog/rtl/defines.v",
+        "dir::../../verilog/rtl/rfx_fabric_top.v",
+        "dir::../../verilog/rtl/config/rfx_wb_slave.v",
+        "dir::../../verilog/rtl/config/rfx_config_ctrl.v",
+        "dir::../../verilog/rtl/config/rfx_ctx_sram.v",
+        "dir::../../verilog/rtl/config/rfx_clk_ctrl.v",
+        "dir::../../verilog/rtl/config/rfx_irq_ctrl.v",
+        "dir::../../verilog/rtl/grid/rfx_grid.v",
+        "dir::../../verilog/rtl/grid/rfx_hbus.v",
+        "dir::../../verilog/rtl/periph/rfx_periph_bank.v",
+        "dir::../../verilog/rtl/periph/rfx_pin_mux.v",
+        "dir::../../verilog/rtl/periph/rfx_io_clamp.v",
+        "dir::../../verilog/rtl/periph/rfx_foc_pwm.v",
+        "dir::../../verilog/rtl/periph/rfx_qei.v",
+        "dir::../../verilog/rtl/periph/rfx_pwm_single.v",
+        "dir::../../verilog/rtl/periph/rfx_can.v",
+        "dir::../../verilog/rtl/periph/rfx_spi_master.v",
+        "dir::../../verilog/rtl/periph/rfx_shared_lut.v"
+    ],
+    "VERILOG_INCLUDE_DIRS": [
+        "dir::../../verilog/rtl"
+    ],
+    "VERILOG_FILES_BLACKBOX": [
+        "dir::../../verilog/rtl/sky130_sram_2kbyte_1rw1r_32x512_8.v",
+        "dir::../../verilog/gl/rfx_col_compute.v",
+        "dir::../../verilog/gl/rfx_col_select.v",
+        "dir::../../verilog/gl/rfx_col_multiply.v",
+        "dir::../../verilog/gl/rfx_col_state.v",
+        "dir::../../verilog/gl/rfx_col_iter.v"
+    ],
+    "CLOCK_PERIOD": 25,
+    "CLOCK_PORT": "wb_clk_i",
+    "CLOCK_NET": "wb_clk_i",
+    "FP_SIZING": "absolute",
+    "DIE_AREA": "0 0 2920 3520",
+    "MAX_TRANSITION_CONSTRAINT": 1.0,
+    "MAX_FANOUT_CONSTRAINT": 16,
+    "PL_TARGET_DENSITY": 0.50,
+    "PL_RESIZER_SETUP_SLACK_MARGIN": 0.4,
+    "GLB_RESIZER_SETUP_SLACK_MARGIN": 0.2,
+    "GLB_RESIZER_HOLD_SLACK_MARGIN": 0.2,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+    "MAGIC_DEF_LABELS": 0,
+    "SYNTH_BUFFERING": 0,
+    "SYNTH_SHARE_RESOURCES": 0,
+    "RUN_HEURISTIC_DIODE_INSERTION": 1,
+    "HEURISTIC_ANTENNA_THRESHOLD": 110,
+    "GRT_REPAIR_ANTENNAS": 1,
+    "GRT_ALLOW_CONGESTION": 0,
+    "EXTRA_LEFS": [
+        "dir::../../lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef",
+        "dir::../../lef/rfx_col_compute.lef",
+        "dir::../../lef/rfx_col_select.lef",
+        "dir::../../lef/rfx_col_multiply.lef",
+        "dir::../../lef/rfx_col_state.lef",
+        "dir::../../lef/rfx_col_iter.lef"
+    ],
+    "EXTRA_GDS_FILES": [
+        "dir::../../gds/sky130_sram_2kbyte_1rw1r_32x512_8.gds",
+        "dir::../../gds/rfx_col_compute.gds",
+        "dir::../../gds/rfx_col_select.gds",
+        "dir::../../gds/rfx_col_multiply.gds",
+        "dir::../../gds/rfx_col_state.gds",
+        "dir::../../gds/rfx_col_iter.gds"
+    ],
+    "EXTRA_LIBS": [
+        "dir::../../lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib",
+        "dir::../../lib/rfx_col_compute.lib",
+        "dir::../../lib/rfx_col_select.lib",
+        "dir::../../lib/rfx_col_multiply.lib",
+        "dir::../../lib/rfx_col_state.lib",
+        "dir::../../lib/rfx_col_iter.lib"
+    ],
+    "MACRO_PLACEMENT_CFG": "dir::macro_placement.cfg",
+    "FP_PDN_MACRO_HOOKS": "u_ctx_sram.banks[0].u_sram vccd1 vssd1 vccd1 vssd1, u_ctx_sram.banks[1].u_sram vccd1 vssd1 vccd1 vssd1, u_grid.u_col0 vccd1 vssd1 vccd1 vssd1, u_grid.u_col1 vccd1 vssd1 vccd1 vssd1, u_grid.u_col2 vccd1 vssd1 vccd1 vssd1, u_grid.u_col3 vccd1 vssd1 vccd1 vssd1, u_grid.u_col4 vccd1 vssd1 vccd1 vssd1, u_grid.u_col5 vccd1 vssd1 vccd1 vssd1, u_grid.u_col6 vccd1 vssd1 vccd1 vssd1, u_grid.u_col7 vccd1 vssd1 vccd1 vssd1",
+    "VDD_NETS": [
+        "vccd1"
+    ],
+    "GND_NETS": [
+        "vssd1"
+    ],
+    "IO_SYNC": 0,
+    "RUN_LINTER": 0,
+    "BASE_SDC_FILE": "dir::base_user_proj_example.sdc",
+    "RUN_CVC": 1,
+    "pdk::sky130*": {
+        "FP_CORE_UTIL": 50,
+        "RT_MAX_LAYER": "met4",
+        "scl::sky130_fd_sc_hd": {
+            "CLOCK_PERIOD": 25
+        },
+        "scl::sky130_fd_sc_hdll": {
+            "CLOCK_PERIOD": 10
+        },
+        "scl::sky130_fd_sc_hs": {
+            "CLOCK_PERIOD": 8
+        },
+        "scl::sky130_fd_sc_ls": {
+            "CLOCK_PERIOD": 10,
+            "SYNTH_MAX_FANOUT": 5
+        },
+        "scl::sky130_fd_sc_ms": {
+            "CLOCK_PERIOD": 10
+        }
+    },
+    "pdk::gf180mcuC": {
+        "STD_CELL_LIBRARY": "gf180mcu_fd_sc_mcu7t5v0",
+        "CLOCK_PERIOD": 24.0,
+        "FP_CORE_UTIL": 40,
+        "RT_MAX_LAYER": "Metal4",
+        "SYNTH_MAX_FANOUT": 4,
+        "PL_TARGET_DENSITY": 0.45
+    }
+}
