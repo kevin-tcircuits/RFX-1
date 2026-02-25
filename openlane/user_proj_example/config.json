@@ -39,7 +39,7 @@
     "DIE_AREA": "0 0 2920 3520",
     "MAX_TRANSITION_CONSTRAINT": 1.0,
     "MAX_FANOUT_CONSTRAINT": 16,
-    "PL_TARGET_DENSITY": 0.50,
+    "PL_TARGET_DENSITY": 0.35,
     "PL_RESIZER_SETUP_SLACK_MARGIN": 0.4,
     "GLB_RESIZER_SETUP_SLACK_MARGIN": 0.2,
     "GLB_RESIZER_HOLD_SLACK_MARGIN": 0.2,
@@ -49,8 +49,18 @@
     "SYNTH_SHARE_RESOURCES": 0,
     "RUN_HEURISTIC_DIODE_INSERTION": 1,
     "HEURISTIC_ANTENNA_THRESHOLD": 110,
-    "GRT_REPAIR_ANTENNAS": 1,
-    "GRT_ALLOW_CONGESTION": 0,
+    "GRT_REPAIR_ANTENNAS": 0,
+    "GRT_ALLOW_CONGESTION": 1,
+    "GRT_OVERFLOW_ITERS": 3,
+    "PL_ROUTABILITY_DRIVEN": 0,
+    "PL_RESIZER_DESIGN_OPTIMIZATIONS": 0,
+    "PL_RESIZER_TIMING_OPTIMIZATIONS": 0,
+    "GLB_RESIZER_DESIGN_OPTIMIZATIONS": 0,
+    "GLB_RESIZER_TIMING_OPTIMIZATIONS": 0,
+    "PL_MAX_DISPLACEMENT_X": 2000,
+    "PL_MAX_DISPLACEMENT_Y": 2000,
+    "DRT_OPT_ITERS": 1,
+    "QUIT_ON_TIMING_VIOLATIONS": 0,
     "EXTRA_LEFS": [
         "dir::../../lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef",
         "dir::../../lef/rfx_col_compute.lef",
@@ -76,7 +86,7 @@
         "dir::../../lib/rfx_col_iter.lib"
     ],
     "MACRO_PLACEMENT_CFG": "dir::macro_placement.cfg",
-    "FP_PDN_MACRO_HOOKS": "u_ctx_sram.banks[0].u_sram vccd1 vssd1 vccd1 vssd1, u_ctx_sram.banks[1].u_sram vccd1 vssd1 vccd1 vssd1, u_grid.u_col0 vccd1 vssd1 vccd1 vssd1, u_grid.u_col1 vccd1 vssd1 vccd1 vssd1, u_grid.u_col2 vccd1 vssd1 vccd1 vssd1, u_grid.u_col3 vccd1 vssd1 vccd1 vssd1, u_grid.u_col4 vccd1 vssd1 vccd1 vssd1, u_grid.u_col5 vccd1 vssd1 vccd1 vssd1, u_grid.u_col6 vccd1 vssd1 vccd1 vssd1, u_grid.u_col7 vccd1 vssd1 vccd1 vssd1",
+    "FP_PDN_MACRO_HOOKS": "u_grid.u_col0 vccd1 vssd1 vccd1 vssd1, u_grid.u_col1 vccd1 vssd1 vccd1 vssd1, u_grid.u_col2 vccd1 vssd1 vccd1 vssd1, u_grid.u_col3 vccd1 vssd1 vccd1 vssd1, u_grid.u_col4 vccd1 vssd1 vccd1 vssd1, u_grid.u_col5 vccd1 vssd1 vccd1 vssd1, u_grid.u_col6 vccd1 vssd1 vccd1 vssd1, u_grid.u_col7 vccd1 vssd1 vccd1 vssd1",
     "VDD_NETS": [
         "vccd1"
     ],
@@ -88,8 +98,8 @@
     "BASE_SDC_FILE": "dir::base_user_proj_example.sdc",
     "RUN_CVC": 1,
     "pdk::sky130*": {
-        "FP_CORE_UTIL": 50,
-        "RT_MAX_LAYER": "met4",
+        "FP_CORE_UTIL": 25,
+        "RT_MAX_LAYER": "met5",
         "scl::sky130_fd_sc_hd": {
             "CLOCK_PERIOD": 25
         },
